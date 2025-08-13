@@ -1,0 +1,359 @@
+{
+  "main": {
+    "id": "5931875fad3bcca4",
+    "type": "split",
+    "children": [
+      {
+        "id": "a0afdd3b57089584",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a51d03adc4c382b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "73cc689c7c649ef0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/Tiempos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tiempos"
+            }
+          },
+          {
+            "id": "ddbffb1db79b3cbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/PREPOSITION/PrepositionsOfTime/AtTiemposExactos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AtTiemposExactos"
+            }
+          },
+          {
+            "id": "4b24e38a364319b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/FuturoSimple.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FuturoSimple"
+            }
+          },
+          {
+            "id": "0c1e1d947bff1132",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/PREPOSITION/PrepositionsOfTime/InPeriodosLargos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "InPeriodosLargos"
+            }
+          },
+          {
+            "id": "40d97e92f21befb1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/PREPOSITION/PrepositionsOfTime/InPeriodosLargos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "InPeriodosLargos"
+            }
+          },
+          {
+            "id": "3399121a394f88b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/PREPOSITION/PrepositionsOfTime/AtTiemposExactos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AtTiemposExactos"
+            }
+          },
+          {
+            "id": "f3ca864c482f176f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/PREPOSITION/PrepositionsOfTime/AtTiemposExactos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AtTiemposExactos"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f1efdabdeea0fb3c",
+    "type": "split",
+    "children": [
+      {
+        "id": "9c34a39df4bed65b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8a1fd8cb264805be",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ff63500b847cd8bc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0035939a560eaea4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9c160cf5fb02aad7",
+    "type": "split",
+    "children": [
+      {
+        "id": "21ef7ef04bdfca85",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ce2b0cc27a1c0678",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Gramática/Tiempos.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Tiempos"
+            }
+          },
+          {
+            "id": "f78450827d97191c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Gramática/Tiempos.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Tiempos"
+            }
+          },
+          {
+            "id": "f1cad4dae174dcce",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "948f8e76f72cf39e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Gramática/Tiempos.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Tiempos"
+            }
+          },
+          {
+            "id": "c18e5a64e2187501",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/Tiempos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tiempos"
+            }
+          },
+          {
+            "id": "fa1624cc743e18f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/FUTURE PLANS/begoingto.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "begoingto"
+            }
+          },
+          {
+            "id": "15d3feee532f5937",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gramática/PasadoSimple.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PasadoSimple"
+            }
+          },
+          {
+            "id": "2e6f37463c8aa88b",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "horizontal",
+    "width": 670.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "a51d03adc4c382b5",
+  "lastOpenFiles": [
+    "Gramática/PREPOSITION/WhatIsPreposition.md",
+    "Gramática/PREPOSITION/PrepositionsOfMovement.md",
+    "Gramática/PREPOSITION/PrepositionsOfTime/AtTiemposExactos.md",
+    "Gramática/PREPOSITION/PrepositionsOfTime/InPeriodosLargos.md",
+    "Gramática/PREPOSITION/PrepositionsOfTime/InSeccionesDelDia.md",
+    "Gramática/PREPOSITION/PrepositionsOfTime/OnPeriodosCortos.md",
+    "Gramática/PREPOSITION/PrepositionsOfPlace/IN.md",
+    "Gramática/PREPOSITION/PrepositionsOfPlace.md",
+    "Gramática/PREPOSITION/PrepositionsOfPlace/AT.md",
+    "Gramática/PREPOSITION/PrepositionsOfTime.md",
+    "Gramática/PREPOSITION/PrepositionsOfPlace",
+    "Gramática/Tiempos.md",
+    "Gramática/PresenteSimple.md",
+    "Gramática/PresenteContinuo.md",
+    "Gramática/PresentePerfecto.md",
+    "Gramática/FuturoSimple.md",
+    "Gramática/PresentePerfectoContinuo.md",
+    "Gramática/PREPOSITION/PrepositionsOfTime",
+    "Untitled.md",
+    "Diccionario/Diccionario.md",
+    "Gramática/PREPOSITION",
+    "Gramática/FuturoPerfecto.md",
+    "Gramática/FuturoContinuo.md",
+    "Gramática/PasadoPerfectoContinuo.md",
+    "Gramática/PasadoPerfecto.md",
+    "Gramática/PasadoSimple.md",
+    "Gramática/PasadoContinuo.md",
+    "Gramática/PAST HABITS/PastHabits.md",
+    "Gramática/PAST HABITS/pastsimple.md",
+    "Gramática/PAST HABITS",
+    "Diccionario",
+    "Gramática/FUTURE PLANS",
+    "Untitled.canvas",
+    "Gramática"
+  ]
+}

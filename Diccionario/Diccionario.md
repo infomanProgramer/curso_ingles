@@ -1,0 +1,1 @@
+**fixed:** adj Compuesto, reparado, fijo, clavado, estable
